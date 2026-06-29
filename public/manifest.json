@@ -1,0 +1,8 @@
+{
+  "name": "Local-First Collaborative Editor",
+  "short_name": "LocalFirstEditor",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8faf7",
+  "theme_color": "#1f9d84"
+}
